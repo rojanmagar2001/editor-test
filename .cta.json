@@ -1,0 +1,19 @@
+{
+  "projectName": "editor-test",
+  "mode": "file-router",
+  "typescript": true,
+  "tailwind": true,
+  "packageManager": "pnpm",
+  "addOnOptions": {},
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "biome",
+    "shadcn",
+    "storybook",
+    "store",
+    "t3env",
+    "tanstack-query"
+  ]
+}
